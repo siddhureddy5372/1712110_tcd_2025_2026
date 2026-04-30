@@ -1,0 +1,22 @@
+raw_data = [
+    {"brand": "Apple", "model": "iPhone 13", "year": 2021, "ram": 4, "storage": 128, "battery": 3240, "price": 799},
+    {"brand": "Apple", "model": "iPhone 14", "year": 2022, "ram": 6, "storage": 128, "battery": 3279, "price": 899},
+    {"brand": "Samsung", "model": "Galaxy S21", "year": 2021, "ram": 8, "storage": 128, "battery": 4000, "price": 799},
+    {"brand": "Samsung", "model": "Galaxy S22", "year": 2022, "ram": 8, "storage": 128, "battery": 3700, "price": 849},
+    {"brand": "Xiaomi", "model": "Mi 11", "year": 2021, "ram": 8, "storage": 256, "battery": 4600, "price": 699},
+    {"brand": "Xiaomi", "model": "Redmi Note 11", "year": 2022, "ram": 6, "storage": 128, "battery": 5000, "price": 299},
+    {"brand": "OnePlus", "model": "9 Pro", "year": 2021, "ram": 8, "storage": 128, "battery": 4500, "price": 969},
+    {"brand": "OnePlus", "model": "10 Pro", "year": 2022, "ram": 12, "storage": 256, "battery": 5000, "price": 999},
+    {"brand": "Google", "model": "Pixel 6", "year": 2021, "ram": 8, "storage": 128, "battery": 4614, "price": 599},
+    {"brand": "Google", "model": "Pixel 7", "year": 2022, "ram": 8, "storage": 128, "battery": 4355, "price": 599},
+    {"brand": "Huawei", "model": "P40", "year": 2020, "ram": 8, "storage": 128, "battery": 3800, "price": 649},
+    {"brand": "Huawei", "model": "Mate 40", "year": 2020, "ram": 8, "storage": 256, "battery": 4200, "price": 899},
+    {"brand": "Oppo", "model": "Find X3", "year": 2021, "ram": 8, "storage": 256, "battery": 4500, "price": 799},
+    {"brand": "Oppo", "model": "Reno 8", "year": 2022, "ram": 8, "storage": 128, "battery": 4500, "price": 499},
+    {"brand": "Vivo", "model": "X60", "year": 2021, "ram": 8, "storage": 128, "battery": 4300, "price": 699},
+    {"brand": "Vivo", "model": "V25", "year": 2022, "ram": 8, "storage": 128, "battery": 4500, "price": 399},
+    {"brand": "Realme", "model": "GT", "year": 2021, "ram": 8, "storage": 128, "battery": 4500, "price": 599},
+    {"brand": "Realme", "model": "9 Pro", "year": 2022, "ram": 6, "storage": 128, "battery": 5000, "price": 349},
+    {"brand": "Sony", "model": "Xperia 5", "year": 2021, "ram": 8, "storage": 128, "battery": 4500, "price": 899},
+    {"brand": "Nokia", "model": "G50", "year": 2021, "ram": 4, "storage": 128, "battery": 5000, "price": 299}
+]
